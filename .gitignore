@@ -1,0 +1,12 @@
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+
+data/따릉이_A.csv
+data/따릉이_B.csv
+data/따릉이_C.csv
+data/따릉이_A_clean.csv
