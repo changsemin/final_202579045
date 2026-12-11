@@ -7,7 +7,7 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent
 
 # 원본 데이터 읽기
-df = pd.read_csv(BASE_DIR / "data" / "따릉이_A.csv")
+df = pd.read_csv(BASE_DIR / "raw" / "따릉이_A.csv")
 
 print("원본 데이터 행 수:", len(df))
 
